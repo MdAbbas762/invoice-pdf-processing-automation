@@ -158,6 +158,12 @@ The workflow combines n8n's built-in file-processing capabilities with custom Ja
 
 ---
 
+## 🔄 Workflow
+
+![Invoice PDF Processing Automation](screenshots/workflow.png)
+
+---
+
 ## 👤 Author
 
 **Muhammad Abbas**
