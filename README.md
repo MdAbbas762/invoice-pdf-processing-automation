@@ -4,6 +4,12 @@ A document-processing pipeline for turning emailed PDF quotes into structured in
 
 ---
 
+## 🎥 Demo
+
+[![Watch Demo](https://img.shields.io/badge/▶%20Watch%20Demo-Loom-625DF5?style=for-the-badge\&logo=loom\&logoColor=white)](https://www.loom.com/share/f41cdb787269448fafd8b533aaf47d43)
+
+---
+
 ## 📌 Overview
 
 This automation handles the processing of invoice and quote documents received as PDF email attachments. When a new email containing a PDF arrives, the workflow extracts the document content, identifies the required business and transaction details, processes the extracted information, and uses those values to populate a standardized invoice design.
